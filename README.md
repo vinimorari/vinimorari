@@ -3,6 +3,10 @@
   <img src="hero-light.svg" alt="Morari. Red Team and Offensive Security. Brazil." width="100%">
 </picture>
 
+<p align="right">
+  <a href="https://tryhackme.com/p/unnamed"><img src="https://tryhackme-badges.s3.amazonaws.com/unnamed.png" alt="TryHackMe badge" height="70"></a>
+</p>
+
 <p align="center">
   <a href="#learning"><b>LEARNING</b></a> &nbsp; / &nbsp;
   <a href="#practicing"><b>PRACTICING</b></a> &nbsp; / &nbsp;
@@ -54,6 +58,7 @@ Write-ups, scripts and small tools from my studies in offensive security, CTFs a
 `04 / REACH OUT`
 
 <p align="center">
+  <a href="mailto:vinimorari@hotmail.com"><b>vinimorari@hotmail.com</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/vinimorari/"><b>LINKEDIN</b></a> &nbsp; / &nbsp;
   <a href="https://tryhackme.com/p/unnamed"><b>TRYHACKME</b></a>
 </p>
