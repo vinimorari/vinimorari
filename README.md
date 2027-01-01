@@ -56,7 +56,6 @@ Write-ups, scripts and small tools from my studies in offensive security, CTFs a
 `04 / REACH OUT`
 
 <p align="center">
-  <a href="mailto:vinimorari@hotmail.com"><b>vinimorari@hotmail.com</b></a> &nbsp; / &nbsp;
   <a href="https://www.linkedin.com/in/vinimorari/"><b>LINKEDIN</b></a> &nbsp; / &nbsp;
   <a href="https://tryhackme.com/p/unnamed"><b>TRYHACKME</b></a>
 </p>
