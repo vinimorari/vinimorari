@@ -24,8 +24,4 @@
     <text x="852" y="110">CYBER SECURITY</text>
     <text x="852" y="128">FIAP 2026 - 2028</text>
   </g>
-  <g stroke="#cf222e" stroke-width="2" fill="none" opacity="0.8">
-    <path d="M790 170 h60 v60"/>
-    <path d="M850 250 h-60"/>
-  </g>
 </svg>
