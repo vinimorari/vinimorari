@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Morari
 
-<!--
-**vinimorari/vinimorari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Cybersecurity student focused on **Red Team & Offensive Security**, based in Brazil.
 
-Here are some ideas to get you started:
+- Cyber Security degree (Tecnólogo) at FIAP, 2026 to 2028
+- TryHackMe: Diamond rank, 300+ day streak ([profile](https://tryhackme.com/p/unnamed))
+- Cisco Networking Academy: Networking Essentials
+- Languages: Portuguese (native), English (fluent), Spanish
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What you'll find here
+Write-ups, scripts and small tools from my studies in offensive security, CTFs and AI security.
+
+## Contact
+[LinkedIn](https://www.linkedin.com/in/vinimorari/)
