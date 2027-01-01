@@ -3,6 +3,10 @@
   <img src="hero-light.svg" alt="Morari. Red Team and Offensive Security. Brazil." width="100%">
 </picture>
 
+<p align="right">
+  <a href="https://tryhackme.com/p/unnamed"><img src="https://cdn-images.tryhackme.com/public-profile/unnamed/30632bbc0de8.png" alt="TryHackMe profile card" width="360"></a>
+</p>
+
 <p align="center">
   <a href="#learning"><b>LEARNING</b></a> &nbsp; / &nbsp;
   <a href="#practicing"><b>PRACTICING</b></a> &nbsp; / &nbsp;
